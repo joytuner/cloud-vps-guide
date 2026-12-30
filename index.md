@@ -20,6 +20,15 @@ ssh -v -o ConnectTimeout=10 user@your-server.example
 
 ## 文章索引
 
-后续将按真实技术问题持续补充独立教程；本文档的示例可独立使用。
+- [SSH 报 REMOTE HOST IDENTIFICATION HAS CHANGED？先验证服务器再登录](articles/ssh-remote-host-identification-changed.html) — 正确处理 SSH 主机密钥变更，避免为了登录关闭身份验证。
+- [VPS 磁盘明明还有空间却报 No space left on device？看 inode](articles/linux-vps-no-space-left-on-device.html) — 用 df、du 和 inode 使用率判断 Linux 空间耗尽原因。
+
+持续补充独立技术教程；本文档与文章中的示例可独立使用。
 
 维护者：[悦通 JoyTun.Net](https://joytun.net/) · [反馈技术问题](https://github.com/joytuner/cloud-vps-guide/issues)
+
+## 悦通 JoyTun.Net 机场推荐（自家推广）
+
+本站记录 VPS 与服务器实战。如果你另外有个人设备的网络访问和生产力连接需求，悦通 JoyTun.Net 提供另一类网络服务选择，可进官网了解适用场景；它并不是 VPS 主机或云服务器的替代品。
+
+**[访问悦通 JoyTun.Net 官网，了解服务与注册方式](https://joytun.net/)**
