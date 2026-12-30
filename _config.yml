@@ -1,0 +1,12 @@
+title: "云服务器与 VPS 实战"
+description: "Linux 服务器、SSH、VPS、备份、服务部署和网络诊断。"
+lang: zh-CN
+url: https://joytuner.github.io
+baseurl: /cloud-vps-guide
+theme: jekyll-theme-cayman
+show_downloads: false
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+exclude:
+  - README.md
