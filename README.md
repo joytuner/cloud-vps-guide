@@ -14,6 +14,10 @@ ssh -v -o ConnectTimeout=10 user@your-server.example
 
 ## 文章索引
 
+- [SSH Permission denied (publickey)？按客户端和服务端分开查](articles/ssh-permission-denied-publickey.md) — 从用户名、公钥选择、授权文件权限和服务日志切分认证失败。（技术）
+- [Linux VPS 进程突然没了？用 journalctl 查 OOM Killer](articles/linux-vps-oom-killed-journalctl.md) — 用内核日志和服务状态判别内存耗尽与普通应用崩溃。（技术）
+- [VPS 怎么选地区？测速之前先确定业务与实际预算](articles/choose-vps-region-network-test.md) — 选择机房时同时考虑延迟、丢包、流量费、运维和数据位置。（分享推荐）
+
 - [SSH 报 REMOTE HOST IDENTIFICATION HAS CHANGED？先验证服务器再登录](articles/ssh-remote-host-identification-changed.md) — 正确处理 SSH 主机密钥变更，避免为了登录关闭身份验证。
 - [VPS 磁盘明明还有空间却报 No space left on device？看 inode](articles/linux-vps-no-space-left-on-device.md) — 用 df、du 和 inode 使用率判断 Linux 空间耗尽原因。
 
