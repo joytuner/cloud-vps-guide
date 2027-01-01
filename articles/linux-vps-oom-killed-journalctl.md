@@ -3,6 +3,7 @@ layout: default
 title: "Linux VPS 进程突然没了？用 journalctl 查 OOM Killer"
 description: "用内核日志和服务状态判别内存耗尽与普通应用崩溃。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # Linux VPS 进程突然没了？用 journalctl 查 OOM Killer

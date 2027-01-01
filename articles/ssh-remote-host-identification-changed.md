@@ -3,6 +3,7 @@ layout: default
 title: "SSH 报 REMOTE HOST IDENTIFICATION HAS CHANGED？先验证服务器再登录"
 description: "正确处理 SSH 主机密钥变更，避免为了登录关闭身份验证。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # SSH 报 REMOTE HOST IDENTIFICATION HAS CHANGED？先验证服务器再登录

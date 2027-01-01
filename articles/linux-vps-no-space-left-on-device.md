@@ -3,6 +3,7 @@ layout: default
 title: "VPS 磁盘明明还有空间却报 No space left on device？看 inode"
 description: "用 df、du 和 inode 使用率判断 Linux 空间耗尽原因。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # VPS 磁盘明明还有空间却报 No space left on device？看 inode

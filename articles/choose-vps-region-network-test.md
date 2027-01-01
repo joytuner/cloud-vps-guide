@@ -3,6 +3,7 @@ layout: default
 title: "VPS 怎么选地区？测速之前先确定业务与实际预算"
 description: "选择机房时同时考虑延迟、丢包、流量费、运维和数据位置。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # VPS 怎么选地区？测速之前先确定业务与实际预算

@@ -3,6 +3,7 @@ layout: default
 title: "VPS 备份选快照还是文件级复制？先证明能恢复"
 description: "按恢复目标、数据库一致性和外部副本成本选择备份方案。"
 date: 2027-01-01
+last_modified_at: 2027-01-01
 ---
 
 # VPS 备份选快照还是文件级复制？先证明能恢复

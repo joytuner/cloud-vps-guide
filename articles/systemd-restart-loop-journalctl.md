@@ -3,6 +3,7 @@ layout: default
 title: "systemd 服务反复重启：journalctl 先找第一条异常"
 description: "查看退出码、重启次数与时间窗口，定位循环重启来源。"
 date: 2027-01-01
+last_modified_at: 2027-01-01
 ---
 
 # systemd 服务反复重启：journalctl 先找第一条异常

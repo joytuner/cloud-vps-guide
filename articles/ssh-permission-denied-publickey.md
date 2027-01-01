@@ -3,6 +3,7 @@ layout: default
 title: "SSH Permission denied (publickey)？按客户端和服务端分开查"
 description: "从用户名、公钥选择、授权文件权限和服务日志切分认证失败。"
 date: 2026-12-31
+last_modified_at: 2026-12-31
 ---
 
 # SSH Permission denied (publickey)？按客户端和服务端分开查
