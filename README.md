@@ -14,6 +14,10 @@ ssh -v -o ConnectTimeout=10 user@your-server.example
 
 ## 文章索引
 
+- [VPS 服务已经启动但端口连不上？用 ss 查监听地址](articles/linux-ss-listen-port.md) — 从服务监听、云防火墙和实际网络路径三层定位连接故障。（技术）
+- [systemd 服务反复重启：journalctl 先找第一条异常](articles/systemd-restart-loop-journalctl.md) — 查看退出码、重启次数与时间窗口，定位循环重启来源。（技术）
+- [VPS 备份选快照还是文件级复制？先证明能恢复](articles/vps-backup-snapshot-file-choice.md) — 按恢复目标、数据库一致性和外部副本成本选择备份方案。（分享推荐）
+
 - [SSH Permission denied (publickey)？按客户端和服务端分开查](articles/ssh-permission-denied-publickey.md) — 从用户名、公钥选择、授权文件权限和服务日志切分认证失败。（技术）
 - [Linux VPS 进程突然没了？用 journalctl 查 OOM Killer](articles/linux-vps-oom-killed-journalctl.md) — 用内核日志和服务状态判别内存耗尽与普通应用崩溃。（技术）
 - [VPS 怎么选地区？测速之前先确定业务与实际预算](articles/choose-vps-region-network-test.md) — 选择机房时同时考虑延迟、丢包、流量费、运维和数据位置。（分享推荐）
