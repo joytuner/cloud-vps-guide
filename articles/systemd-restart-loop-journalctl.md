@@ -25,4 +25,4 @@ journalctl -u myapp.service --since "-20 min" --no-pager
 ## 参考与延伸
 
 - [官方文档或技术标准](https://www.freedesktop.org/software/systemd/man/latest/systemctl.html)
-- [VPS 备份选快照还是文件级复制？先证明能恢复](https://joytuner.github.io/cloud-vps-guide/articles/vps-backup-snapshot-file-choice.html)
+- [VPS 备份选快照还是文件级复制？先证明能恢复](https://docs.joytun.net/cloud-vps-guide/articles/vps-backup-snapshot-file-choice.html)

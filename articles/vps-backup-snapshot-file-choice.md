@@ -23,4 +23,4 @@ last_modified_at: 2027-01-01
 ## 参考与延伸
 
 - [官方文档或技术标准](https://www.postgresql.org/docs/current/backup.html)
-- [VPS 服务已经启动但端口连不上？用 ss 查监听地址](https://joytuner.github.io/cloud-vps-guide/articles/linux-ss-listen-port.html)
+- [VPS 服务已经启动但端口连不上？用 ss 查监听地址](https://docs.joytun.net/cloud-vps-guide/articles/linux-ss-listen-port.html)

@@ -28,4 +28,4 @@ curl -I --connect-timeout 5 http://127.0.0.1:8080/
 ## 参考与延伸
 
 - [官方文档或技术标准](https://man7.org/linux/man-pages/man8/ss.8.html)
-- [systemd 服务反复重启：journalctl 先找第一条异常](https://joytuner.github.io/cloud-vps-guide/articles/systemd-restart-loop-journalctl.html)
+- [systemd 服务反复重启：journalctl 先找第一条异常](https://docs.joytun.net/cloud-vps-guide/articles/systemd-restart-loop-journalctl.html)
