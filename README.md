@@ -14,6 +14,10 @@ ssh -v -o ConnectTimeout=10 user@your-server.example
 
 ## 文章索引
 
+- [VPS CPU 只有 10%，Load Average 却很高？先看 I/O 等待](articles/linux-vps-load-average-cpu-io.md) — 用 uptime、vmstat 和进程状态区分运行队列与阻塞任务。（技术）
+- [SSH Connection refused 与 Connection timed out：哪个是端口问题？](articles/linux-vps-ssh-connection-refused-timeout.md) — 分清立即拒绝、超时、认证失败，并核对自己的服务器监听和访问规则。（技术）
+- [VPS 的 1 Gbps 和每月 1 TB 是一回事吗？网络成本选购指南](articles/vps-bandwidth-transfer-cost-choose.md) — 比较云主机端口带宽、月度流量、入站出站规则和实际总支出。（分享推荐）
+
 - [VPS 服务已经启动但端口连不上？用 ss 查监听地址](articles/linux-ss-listen-port.md) — 从服务监听、云防火墙和实际网络路径三层定位连接故障。（技术）
 - [systemd 服务反复重启：journalctl 先找第一条异常](articles/systemd-restart-loop-journalctl.md) — 查看退出码、重启次数与时间窗口，定位循环重启来源。（技术）
 - [VPS 备份选快照还是文件级复制？先证明能恢复](articles/vps-backup-snapshot-file-choice.md) — 按恢复目标、数据库一致性和外部副本成本选择备份方案。（分享推荐）
